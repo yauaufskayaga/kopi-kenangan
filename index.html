@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kopi Kenangan Senja</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="#" class="navbar-logo">kenangan<span>senja.</span></a>
+
+    <nav class="navbar-nav" id="nav-menu">
+      <a href="#home">Home</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+
+    <div class="navbar-extra">
+      <a href="#" id="search"><i data-feather="search"></i></a>
+      <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+      <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Selamat Datang di <span>Kopi Kenangan Senja</span></h1>
+      <p>Tempat terbaik menikmati kopi hangat ditemani suasana senja.</p>
+      <a href="#menu" class="btn">Lihat Menu</a>
+    </div>
+  </section>
+
+  <!-- Tentang Kami -->
+  <section id="about" class="about">
+    <h2>Tentang Kami</h2>
+    <p>Kopi Kenangan Senja hadir untuk memberikan pengalaman ngopi yang hangat, nyaman, dan penuh kenangan. 
+       Kami menggunakan biji kopi pilihan dengan racikan barista berpengalaman.</p>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="menu">
+    <h2>Menu Kami</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <h3>Espresso</h3>
+        <p>Kopi pekat dengan cita rasa kuat.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Cappuccino</h3>
+        <p>Perpaduan espresso, susu, dan foam.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Latte</h3>
+        <p>Kopi lembut dengan susu creamy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="contact" class="contact">
+    <h2>Kontak Kami</h2>
+    <form>
+      <input type="text" placeholder="Nama" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Pesan" required></textarea>
+      <button type="submit" class="btn">Kirim</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Kopi Kenangan Senja. All rights reserved.</p>
+    <div class="social">
+      <a href="#"><i data-feather="instagram"></i></a>
+      <a href="#"><i data-feather="facebook"></i></a>
+      <a href="#"><i data-feather="twitter"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    feather.replace();
+
+    const hamburger = document.getElementById('hamburger-menu');
+    const navMenu = document.getElementById('nav-menu');
+
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
